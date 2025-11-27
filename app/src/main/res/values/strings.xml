@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">EspaciApp</string>
+    <string name="encuentra_tu_espacio">Encuentra tu espacio</string>
+    <string name="conectado">Conectado</string>
+    <string name="desconectado">Desconectado</string>
+    <string name="zona">Zona %1$s</string>
+    <string name="espacios_disponibles">Espacios Disponibles</string>
+    <string name="libres">Libres</string>
+    <string name="total">Total</string>
+    <string name="minutos">%1$d min</string>
+</resources>
